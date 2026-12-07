@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nazmus Sakib Akash: Meta Ads specialist and web builder</title>
+  <meta name="description" content="Meta Ads specialist and AI-assisted web builder. Real campaign results: 63% lower cost per lead for a client, 4,645 customer conversations, 1.37M+ impressions." />
+  <meta name="robots" content="noindex" /><!-- remove at launch -->
+  <meta name="theme-color" content="#0F1D22" />
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top">Akash</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="top">
+    <!-- 3D orbit (desktop only; added by orbit.js). Flat hero below is the default. -->
+    <section class="stage" id="stage" aria-label="Orbit of work" hidden>
+      <div class="stage-pin">
+        <canvas id="orbit" aria-hidden="true"></canvas>
+        <div class="orbit-hero" id="orbitHero">
+          <p class="hello">I’m Akash — a digital marketer and web builder.</p>
+          <h1 class="orbit-title" data-headline></h1>
+        </div>
+        <p class="orbit-hint" id="orbitHint">Scroll to fly through my work</p>
+        <p class="orbit-hint orbit-hint-gallery" id="galleryHint">Choose a card to open the case study</p>
+      </div>
+    </section>
+
+    <section class="hero" id="hero">
+      <img class="hero-photo" src="/img/akash.jpg" alt="Portrait of Nazmus Sakib Akash" width="800" height="800" />
+      <div class="hero-text">
+        <p class="hello">I’m Akash — a digital marketer and web builder.</p>
+        <h1 data-headline></h1>
+        <p class="subline" data-subline></p>
+        <ul class="tags" data-tags></ul>
+      </div>
+    </section>
+
+    <section class="results" id="results" aria-labelledby="results-h">
+      <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C120 6 240 6 360 30 S600 54 720 30 S960 6 1080 30 S1320 54 1440 30" /></svg>
+      <h2 id="results-h">Results</h2>
+      <div class="metrics" data-metrics></div>
+      <p class="fine">Figures from Meta Ads Manager. Own-brand campaigns ran in Bangladesh and are converted at 122 BDT = $1.</p>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-h">
+      <h2 id="work-h">Work</h2>
+      <div class="tabs" role="tablist" aria-label="Work type" data-tabs></div>
+      <ul class="cards" data-cards></ul>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <ol class="timeline" data-timeline></ol>
+    </section>
+
+    <section class="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <div class="about-grid">
+        <p class="about-text">I’m a digital marketer and web builder. I’ve run Meta Ads lead-generation campaigns for clients in the USA and Canada, prepared Google and Meta Ads performance reports, spent four years in IT support, and founded two e-commerce brands. I build fast websites and create marketing videos with AI tools, so small businesses get professional results without agency prices. I’m also studying for a BSc in Software Design, AI and Cloud Computing.</p>
+        <dl class="skills" data-skills></dl>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Let’s talk about your next campaign or website.</h2>
+      <p data-location></p>
+      <div class="actions" data-actions></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span data-year></span> Nazmus Sakib Akash</p>
+  </footer>
+
+  <dialog class="case" id="case" aria-labelledby="case-title" data-lenis-prevent>
+    <div class="case-inner">
+      <button class="case-close" type="button" aria-label="Close case study">Close</button>
+      <div data-case></div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
