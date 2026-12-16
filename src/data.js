@@ -158,6 +158,7 @@ export const projects = [
   },
   {
     id: 'wp-ottavine', group: 'web', kind: 'concept',
+    url: 'https://nsakash.github.io/ottavine-atelier-demo/', urlLabel: 'Open the demo',
     title: 'Ottavine Atelier: WordPress salon website',
     metric: 'Booking', metricLabel: 'request form that only offers real opening times',
     period: '',
@@ -169,10 +170,11 @@ export const projects = [
       { src: '/img/wp-ottavine.jpg', alt: 'Ottavine Atelier WordPress demo on a laptop and a phone: headline Colour, cut and care at an unhurried pace' },
       { src: '/img/wp-ottavine-book.jpg', alt: 'Ottavine Atelier booking request page with service, date and time fields' },
     ],
-    note: 'Ottavine Atelier is a fictional salon made for this demo. Photos are AI-generated. The site runs on my computer for now, so there is no public link.',
+    note: 'Ottavine Atelier is a fictional salon made for this demo. Photos are AI-generated. The demo link opens a read-only copy of the WordPress site, so forms, booking and checkout are switched off.',
   },
   {
     id: 'wp-noirvale', group: 'web', kind: 'concept',
+    url: 'https://nsakash.github.io/noirvale-demo/', urlLabel: 'Open the demo',
     title: 'Noirvale: WooCommerce fashion shop',
     metric: '16', metricLabel: 'products with sizes, colours and filters',
     period: '',
@@ -184,10 +186,11 @@ export const projects = [
       { src: '/img/wp-noirvale.jpg', alt: 'Noirvale WooCommerce demo on a laptop and a phone: shop page with filters and the home page hero' },
       { src: '/img/wp-noirvale-product.jpg', alt: 'Noirvale product page with size and colour options and an Add to cart button' },
     ],
-    note: 'Noirvale is a fictional label made for this demo. No real orders or payments. Photos are AI-generated. The site runs on my computer for now, so there is no public link.',
+    note: 'Noirvale is a fictional label made for this demo. No real orders or payments. Photos are AI-generated. The demo link opens a read-only copy of the WordPress site, so forms, booking and checkout are switched off.',
   },
   {
     id: 'wp-halcourt', group: 'web', kind: 'concept',
+    url: 'https://nsakash.github.io/halcourt-advisory-demo/', urlLabel: 'Open the demo',
     title: 'Halcourt Advisory: WordPress business website',
     metric: 'Enquiry', metricLabel: 'form with spam protection and email alerts',
     period: '',
@@ -199,7 +202,7 @@ export const projects = [
       { src: '/img/wp-halcourt.jpg', alt: 'Halcourt Advisory WordPress demo on a laptop and a phone: headline Calmer operations for growing businesses' },
       { src: '/img/wp-halcourt-project.jpg', alt: 'Halcourt Advisory project page with a before-and-after results chart' },
     ],
-    note: 'Halcourt Advisory is a fictional firm made for this demo; its people and figures are invented. Photos are AI-generated. The site runs on my computer for now, so there is no public link.',
+    note: 'Halcourt Advisory is a fictional firm made for this demo; its people and figures are invented. Photos are AI-generated. The demo link opens a read-only copy of the WordPress site, so forms, booking and checkout are switched off.',
   },
   {
     id: 'this-site', group: 'web', kind: 'site',

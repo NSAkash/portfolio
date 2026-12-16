@@ -106,7 +106,7 @@ export function openCase(id) {
       <section><h3>Execution</h3><p>${esc(p.execution)}</p></section>
       <section><h3>Results</h3><ul>${p.results.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></section>
     </div>
-    ${p.url ? `<p class="case-links"><a class="btn btn-main" href="${esc(p.url)}" target="_blank" rel="noopener">Open the live site</a>${p.repo ? `<a class="btn" href="${esc(p.repo)}" target="_blank" rel="noopener">See the code</a>` : ''}</p>` : ''}
+    ${p.url ? `<p class="case-links"><a class="btn btn-main" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || 'Open the live site')}</a>${p.repo ? `<a class="btn" href="${esc(p.repo)}" target="_blank" rel="noopener">See the code</a>` : ''}</p>` : ''}
     ${p.chart ? chartSVG(p.chart, p.chartCaption) : ''}
     ${(p.images || []).map((im) => `<figure class="proof"><img src="${im.src}" alt="${esc(im.alt)}" loading="lazy" /></figure>`).join('')}
     ${p.note ? `<p class="fine">${esc(p.note)}</p>` : ''}`;
